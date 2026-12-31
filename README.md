@@ -151,7 +151,7 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 - ☕ [SIPIO Coffee](https://github.com/Assrar2007/sipio-coffee): cinematic scroll-controlled animation · [Live](https://assrar2007.github.io/sipio-coffee/)
 - 💸 [MoneySense](https://github.com/Assrar2007/moneysense) · [Live](https://moneysense-jet.vercel.app)
 - 🍺 [Brewmaster](https://github.com/Assrar2007/brewmaster) · [Live](https://brewmaster-eight.vercel.app)
-- 🎬 [Dokie Studio](https://github.com/Assrar2007/dokie-studio) · [Live](https://dokie-studio-gamma.vercel.app/)
+- 🎬 [Dokie Studio](https://github.com/Assrar2007/dokie-studio) · [Live](https://dokie-studio.vercel.app)
 - 🌤️ [Weather App](https://assrar2007.github.io/weather-app/) · 🍎 [Apple & Co News](https://assrar2007.github.io/news---app/) · 🎞️ [Movie Recommender](https://assrar2007.github.io/Movie-Recommender/)
 - 🚚 [RouteX](https://github.com/Assrar2007/RouteX): delivery route optimizer (Held-Karp DP and greedy nearest neighbour)
 - 📈 Power BI: [Retail Sales](https://github.com/Assrar2007/Retail-Sales-Analytics-Dashboard-using-Power-BI) · [HR Report](https://github.com/Assrar2007/HR-REPORT) · [Sales Report](https://github.com/Assrar2007/Sales-Report)
