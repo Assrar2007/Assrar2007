@@ -220,35 +220,6 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
 </p>
 
-<!-- ============ CERTS + EDUCATION ============ -->
-<img src="./assets/h-certs.svg" width="100%" alt="Certifications" />
-
-<details>
-<summary><b>📜 View all certifications</b></summary>
-<br/>
-
-| Certificate | Issuer | Year |
-|---|---|---|
-| Google Cloud Data Analytics | Google | 2025 |
-| Gemini Certified Student | Google Gemini | 2025 |
-| Microsoft Cloud & AI Bootcamp | Microsoft | 2025 |
-| Database and SQL for Data Science with Python | Coursera (IBM) | 2025 |
-| Innovating with Google Cloud AI | Simplilearn | 2025 |
-| Introduction to Data Science | Infosys Springboard | 2025 |
-| Data Analytics Job Simulation | Quantium | 2025 |
-| Consultant Job Simulation | Accenture | 2025 |
-| AI for Beginners | HP | 2025 |
-| Artificial Intelligence Beginners Guide | Simplilearn | 2025 |
-
-</details>
-
-<img src="./assets/h-education.svg" width="100%" alt="Education" />
-
-| | |
-|---|---|
-| 🏛️ **B.S. Abdur Rahman Crescent Institute of Science and Technology** | B.Tech, Artificial Intelligence & Data Science · 2025 – 2029 · Sem 1 GPA **9.86**, Class Topper |
-| 🏫 **VELS** | Class XII **93%** · Class X **96%** · Inter-School Maths First Prize |
-
 <!-- ============ STATS ============ -->
 <img src="./assets/h-stats.svg" width="100%" alt="GitHub analytics" />
 

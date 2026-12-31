@@ -301,8 +301,6 @@ SECTIONS = [
     ("honours", "Honours &amp; impact", "recognition along the way", "#FFB300"),
     ("experience", "Experience", "internships · leadership · open source", "#7C4DFF"),
     ("projects", "Featured projects", "click a card to open the repo", "#00E5A8"),
-    ("certs", "Certifications", "always learning", "#FFD54F"),
-    ("education", "Education", "where I study", "#4FC3F7"),
     ("stack", "Tech stack", "what I ship with", "#4FC3F7"),
     ("stats", "GitHub analytics", "updated live", "#E040FB"),
     ("skyline", "Contribution universe", "my commits in 3D, the snake eats them daily", "#00E5A8"),
