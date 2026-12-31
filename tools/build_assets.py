@@ -329,7 +329,50 @@ def headers():
 </svg>""")
 
 
+# ---------------------------------------------------------------- intro chips
+CHIPS = [
+    ("linkedin", "7K+ followers", "on LinkedIn", "#0A66C2", "#4FC3F7",
+     '<rect x="-13" y="-13" width="26" height="26" rx="6" fill="#0A66C2"/><text x="0" y="6" text-anchor="middle" style="font:800 16px Arial,sans-serif;fill:#fff">in</text>'),
+    ("location", "Chennai, India", "based in", "#00E5A8", "#00B4D8",
+     '<path d="M0 -14a10 10 0 0 1 10 10c0 8-10 18-10 18s-10-10-10-18a10 10 0 0 1 10-10z" fill="#00E5A8"/><circle cx="0" cy="-4" r="4" fill="#0b1020"/>'),
+    ("open", "Internships &amp; collabs", "open to", "#FFB300", "#FF6D00",
+     '<circle r="12" fill="#FFB300" opacity=".25" class="ping"/><circle r="7" fill="#FFB300"/>'),
+    ("building", "AI agents &amp; MCP", "currently building", "#B388FF", "#E040FB",
+     '<path d="M0 -14l3.5 9.5L13 -1l-9.5 3.5L0 12l-3.5-9.5L-13 -1l9.5-3.5z" fill="#B388FF" class="twinkle"/>'),
+]
+
+
+def chips():
+    w, h = 310, 70
+    for slug, value, label, c1, c2, icon in CHIPS:
+        write(f"chip-{slug}.svg", f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
+<defs>{BG}
+  <linearGradient id="e" x1="0" x2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient>
+  <filter id="g" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<style>
+  .l{{font:600 12px {FONT};fill:#8f9bc8;letter-spacing:1.5px;text-transform:uppercase}}
+  .v{{font:800 18px {FONT};fill:#fff}}
+  .ring{{stroke-dasharray:150 70;animation:r 5s linear infinite}}
+  @keyframes r{{to{{stroke-dashoffset:-660}}}}
+  .ping{{animation:ping 1.8s ease-out infinite;transform-origin:0 0}}
+  @keyframes ping{{0%{{transform:scale(.6);opacity:.6}}100%{{transform:scale(1.9);opacity:0}}}}
+  .twinkle{{animation:tw 2.4s ease-in-out infinite;transform-origin:0 0}}
+  @keyframes tw{{50%{{transform:rotate(45deg) scale(.8)}}}}
+</style>
+<rect x="2" y="2" width="{w-4}" height="{h-4}" rx="{(h-4)/2}" fill="url(#bg)"/>
+<rect x="2" y="2" width="{w-4}" height="{h-4}" rx="{(h-4)/2}" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="2"/>
+<rect x="2" y="2" width="{w-4}" height="{h-4}" rx="{(h-4)/2}" fill="none" stroke="url(#e)" stroke-width="2.5" class="ring"/>
+<circle cx="36" cy="35" r="20" fill="{c1}" opacity=".35" filter="url(#g)"/>
+<g transform="translate(36,35)">{icon}</g>
+<text x="68" y="29" class="l">{label}</text>
+<text x="68" y="50" class="v">{value}</text>
+</svg>""")
+
+
 if __name__ == "__main__":
+    chips()
     achievements()
     impact()
     terminal()

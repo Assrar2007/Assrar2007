@@ -7,10 +7,10 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00E5A8&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I'm+Mohammed+Assrarullah;AI+%26+Data+Science+%40+BSA+Crescent+Institute;I+build+AI+products+that+actually+ship;2026+Global+Recognition+Award+winner;Top+250+Google+Student+Ambassador+'25" alt="Typing intro" /></a>
 
-<a href="https://www.linkedin.com/in/mohammed-assrar"><img src="https://img.shields.io/badge/LinkedIn-7K%2B_followers-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn 7K+ followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=Assrar2007&style=flat-square&color=7c4dff&label=Profile+views" alt="Profile views" />
-<img src="https://img.shields.io/badge/Based_in-Chennai,_India-00E5A8?style=flat-square" alt="Chennai" />
-<img src="https://img.shields.io/badge/Open_to-internships_%26_collabs-FFB300?style=flat-square" alt="Open to" />
+<a href="https://www.linkedin.com/in/mohammed-assrar"><img src="./assets/chip-linkedin.svg" width="24%" alt="7K+ followers on LinkedIn" /></a>
+<img src="./assets/chip-location.svg" width="24%" alt="Based in Chennai, India" />
+<img src="./assets/chip-open.svg" width="24%" alt="Open to internships and collabs" />
+<img src="./assets/chip-building.svg" width="24%" alt="Currently building AI agents and MCP" />
 
 </div>
 
@@ -253,5 +253,7 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 </div>
 
 <br/>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=Assrar2007&style=for-the-badge&color=7c4dff&label=visitors" alt="Profile visitors" /></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c4dff,50:00b4d8,100:00e5a8&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontColor=ffffff&fontAlignY=72" width="100%" alt="footer" />
