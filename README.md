@@ -5,79 +5,69 @@
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00E5A8&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Mohammed+Assrarullah;AI+%26+Data+Science+%40+BSA+Crescent+Institute;I+build+AI+products+that+actually+ship;2026+Global+Recognition+Award+winner;Top+250+Google+Student+Ambassador+'25" alt="Typing intro" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00E5A8&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I'm+Mohammed+Assrarullah;AI+%26+Data+Science+%40+BSA+Crescent+Institute;I+build+AI+products+that+actually+ship;2026+Global+Recognition+Award+winner;Top+250+Google+Student+Ambassador+'25" alt="Typing intro" /></a>
 
-<br/>
-
-<img src="https://img.shields.io/badge/🏆_2026-Global_Recognition_Award-FFB300?style=for-the-badge" alt="2026 Global Recognition Award" />
-<img src="https://img.shields.io/badge/Google-Top_250_Student_Ambassador_'25-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Top 250 Google Student Ambassador" />
-<img src="https://img.shields.io/badge/AWS-Student_Builder_Campus_Leader-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS SBCL" />
-<br/>
-<img src="https://img.shields.io/badge/McKinsey-Forward_Alumni-051C2C?style=for-the-badge&logo=mckinsey&logoColor=white" alt="McKinsey Forward Alumni" />
-<img src="https://img.shields.io/badge/HundrED-Youth_Ambassador-00B4D8?style=for-the-badge" alt="HundrED Youth Ambassador" />
-<img src="https://img.shields.io/badge/Sem_1_GPA-9.86%2F10_·_Class_Topper-00E5A8?style=for-the-badge" alt="GPA 9.86" />
-<br/>
-<a href="https://www.linkedin.com/in/mohammed-assrar"><img src="https://img.shields.io/badge/LinkedIn-7K%2B_followers-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn 7K+ followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=Assrar2007&style=for-the-badge&color=7c4dff&label=Profile+views" alt="Profile views" />
+<a href="https://www.linkedin.com/in/mohammed-assrar"><img src="https://img.shields.io/badge/LinkedIn-7K%2B_followers-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn 7K+ followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=Assrar2007&style=flat-square&color=7c4dff&label=Profile+views" alt="Profile views" />
+<img src="https://img.shields.io/badge/Based_in-Chennai,_India-00E5A8?style=flat-square" alt="Chennai" />
+<img src="https://img.shields.io/badge/Open_to-internships_%26_collabs-FFB300?style=flat-square" alt="Open to" />
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About me
+<!-- ============ ABOUT ============ -->
+<img src="./assets/h-about.svg" width="100%" alt="About me" />
 
 <table border="0" width="100%">
 <tr>
-<td width="60%" valign="top">
+<td width="50%" valign="top">
 
 I'm **Mohammed Assrarullah**, a **B.Tech Artificial Intelligence & Data Science** student (2025–2029) at **B.S. Abdur Rahman Crescent Institute of Science and Technology**, Chennai.
 
 I sit where **building** meets **community**. I ship full-stack AI products, from idea to live deployment, and I help thousands of students get into AI, cloud and open source.
 
-- 🤖 **Build:** AI/ML apps, data analytics, and full-stack web, deployed on **Azure**, **Docker**, **Render** and **Vercel**
-- 🇮🇳 **Hack:** 10+ **Smart India Hackathon** prototypes for real problem statements
-- 🌍 **Lead:** Google Student Ambassador (1.0 → 2.0 Top 250 → 3.0 and Mentor), AWS SBCL, HackerRank Campus Crew
-- 🧩 **Open source:** GSSoC '26, SSoC S5, SWOC, NSoC '26, Open Source Connect Global
-- 🧠 **Exploring:** AI agents, MCP, Claude Code skills, in-browser ML on WebGPU, explainable ML
-- 📫 **Reach me:** [epicassrar0311@gmail.com](mailto:epicassrar0311@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohammed-assrar)
+- 🤖 **Build:** AI/ML apps, data analytics, and full-stack web on **Azure**, **Docker**, **Render** and **Vercel**
+- 🇮🇳 **Hack:** 10+ **Smart India Hackathon** prototypes
+- 🌍 **Lead:** Google Student Ambassador → Mentor, AWS SBCL, HackerRank Campus Crew
+- 🧩 **Open source:** GSSoC '26, SSoC S5, SWOC, NSoC '26, OSCG
+- 🧠 **Exploring:** AI agents, MCP, Claude Code skills, WebGPU ML
 
 > *"Your first post won't change your life. But your next 100 might."*
 
 </td>
-<td width="40%" align="center" valign="middle">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding" />
+<td width="50%" valign="middle" align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="about.js: role, base, builds, cloud, AI, leadership" />
 </td>
 </tr>
 </table>
 
----
-
-## 📈 Impact by the numbers
+<!-- ============ HONOURS ============ -->
+<img src="./assets/h-honours.svg" width="100%" alt="Honours and impact" />
 
 <div align="center">
-
-| 👥 **7K+** | 📣 **2.8L+** | 🎓 **800+** | ☁️ **300+** | 🏅 **Top 250** | 💼 **50+** |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| followers | impressions | mentored | AWS sign-ups | GSA of 900+ | roles |
-
+  <img src="./assets/achievements.svg" width="100%" alt="2026 Global Recognition Award · Top 250 Google Student Ambassador · AWS Student Builder Campus Leader · McKinsey Forward Alumni · Top 1% Campus Ambassador EDC IIT Delhi · 9.86 GPA Class Topper" />
+  <br/>
+  <img src="./assets/impact.svg" width="100%" alt="7K+ LinkedIn followers · 2.8L+ impressions · 800+ students mentored · 300+ AWS sign-ups · 50+ roles · 10+ SIH prototypes" />
 </div>
 
----
+<details>
+<summary><b>🏅 Full honours list</b></summary>
+<br/>
 
-## 🏆 Honours and awards
-
-- 🌍 **2026 Global Recognition Award** for contributions to student leadership, technology education and community development, chosen through an international selection process
-- 🟦 **Top 250 Google Student Ambassador** (GSA 2.0, from 900+ nationwide). Earned the **Ranger Tier** in GSA 1.0, then became a **GSA Mentor in 2026** guiding 680+ ambassadors
-- 🚀 **Top 1% Campus Ambassador** at **EDC, IIT Delhi**
-- 🎪 **Top 1000 Campus Ambassadors**, **Techfest '25, IIT Bombay** (Asia's largest science and tech fest)
-- 📢 **Internshala Student Partner**, 4 consecutive terms; **Top 10 performer** in term 1
-- ☁️ **Cloud Junction Campus Ambassador**, selected from 10,000+ applicants
-- 🎓 **9.86 / 10 GPA** and **Class Topper**, Semester 1
+- 🌍 **2026 Global Recognition Award** for student leadership, technology education and community development (international selection)
+- 🟦 **Top 250 Google Student Ambassador** (GSA 2.0, from 900+). **Ranger Tier** in GSA 1.0, **GSA Mentor in 2026** guiding 680+ ambassadors
+- 🚀 **Top 1% Campus Ambassador**, EDC IIT Delhi
+- 🎪 **Top 1000 Campus Ambassadors**, Techfest '25, IIT Bombay
+- 📢 **Internshala Student Partner**, 4 consecutive terms, **Top 10** in term 1
+- ☁️ **Cloud Junction Campus Ambassador**, chosen from 10,000+ applicants
+- 🎓 **9.86 / 10 GPA**, **Class Topper**, Semester 1
 - ➗ **First Prize**, Inter-School Mathematics Competition
 
----
+</details>
 
-## 💼 Experience
+<!-- ============ EXPERIENCE ============ -->
+<img src="./assets/h-experience.svg" width="100%" alt="Experience" />
 
 <details open>
 <summary><b>🧑‍💻 Tech internships</b></summary>
@@ -142,58 +132,21 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 
 </details>
 
----
+<!-- ============ PROJECTS ============ -->
+<img src="./assets/h-projects.svg" width="100%" alt="Featured projects" />
 
-## 🚀 Featured projects
-
-<table>
+<table border="0" width="100%">
 <tr>
-<td width="50%" valign="top">
-
-### 🌱 [AI Soil Analytics System](https://github.com/Assrar2007/ai-soil-analytics-system)
-Soil nutrient assessment and crop advisory. Built in my Infosys Springboard 7.0 internship and deployed on an **Azure VM** with Docker, Linux and Caddy (also on Render).
-<br/>`FastAPI` `OpenCV` `PostgreSQL` `Docker` `Azure`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌊 [AapdaSetu](https://github.com/Assrar2007/aapdasetu-sih-26223)
-Local-first community flood preparedness and response, built for SIH 26223.
-<br/>`TypeScript` `Offline-first` · [**Live demo →**](https://aapdasetu-sih-26223.vercel.app)
-
-</td>
+<td width="50%"><a href="https://github.com/Assrar2007/ai-soil-analytics-system"><img src="./assets/project-soil.svg" width="100%" alt="AI Soil Analytics System" /></a></td>
+<td width="50%"><a href="https://aapdasetu-sih-26223.vercel.app"><img src="./assets/project-aapdasetu.svg" width="100%" alt="AapdaSetu (live demo)" /></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🛰️ [AstraLab](https://github.com/Assrar2007/astralab-sih-26226)
-Student space-rover demonstrator with a mission-control web app, built for SIH 26226.
-<br/>`TypeScript` `Telemetry UI` · [**Live demo →**](https://astralab-sih-26226.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### ⚒️ [Anvil Editor](https://github.com/Assrar2007/anvil-editor)
-AI code editor with a Claude coding agent and MCP support.
-<br/>`Electron` `Monaco` `MCP` `Agents`
-
-</td>
+<td width="50%"><a href="https://astralab-sih-26226.vercel.app"><img src="./assets/project-astralab.svg" width="100%" alt="AstraLab (live demo)" /></a></td>
+<td width="50%"><a href="https://github.com/Assrar2007/anvil-editor"><img src="./assets/project-anvil.svg" width="100%" alt="Anvil Editor" /></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 📊 [Workforce Insights](https://github.com/Assrar2007/workforce-insights-dashboard)
-Explainable attrition risk (SHAP), retention planner, fairness checks and a data-grounded assistant.
-<br/>`Python` `SHAP` `ML` · [**Live demo →**](https://workforce-insights.onrender.com)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔎 [Open Deep Researcher](https://github.com/Assrar2007/open-deep-researcher)
-Local research workspace that writes evidence-led, cited reports.
-<br/>`Python` `LLM` `RAG`
-
-</td>
+<td width="50%"><a href="https://workforce-insights.onrender.com"><img src="./assets/project-workforce.svg" width="100%" alt="Workforce Insights (live demo)" /></a></td>
+<td width="50%"><a href="https://github.com/Assrar2007/open-deep-researcher"><img src="./assets/project-researcher.svg" width="100%" alt="Open Deep Researcher" /></a></td>
 </tr>
 </table>
 
@@ -246,19 +199,16 @@ Local research workspace that writes evidence-led, cited reports.
 
 </details>
 
----
+<!-- ============ STACK ============ -->
+<img src="./assets/h-stack.svg" width="100%" alt="Tech stack" />
 
-## 🛠️ Tech stack
-
-**Languages and frontend**
 <p align="center">
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,html,css,react,nextjs,tailwind,threejs,electron&theme=dark" alt="Languages and frontend" /></a>
-</p>
-
-**Backend, data and AI**
-<p align="center">
+  <br/><br/>
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,mysql,sqlite,tensorflow,opencv,sklearn&theme=dark" alt="Backend, data and AI" /></a>
-  <br/>
+  <br/><br/>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=azure,gcp,aws,docker,vercel,linux,git,github,githubactions,vscode&theme=dark" alt="Cloud and DevOps" /></a>
+  <br/><br/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/SHAP-1f425f?style=for-the-badge" />
@@ -266,22 +216,15 @@ Local research workspace that writes evidence-led, cited reports.
   <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude%20%2F%20MCP-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-</p>
-
-**Cloud and DevOps**
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=azure,gcp,aws,docker,vercel,linux,git,github,githubactions,vscode&theme=dark" alt="Cloud and DevOps" /></a>
-  <br/>
   <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" />
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
 </p>
 
----
-
-## 📜 Certifications
+<!-- ============ CERTS + EDUCATION ============ -->
+<img src="./assets/h-certs.svg" width="100%" alt="Certifications" />
 
 <details>
-<summary><b>View all</b></summary>
+<summary><b>📜 View all certifications</b></summary>
 <br/>
 
 | Certificate | Issuer | Year |
@@ -299,18 +242,15 @@ Local research workspace that writes evidence-led, cited reports.
 
 </details>
 
----
-
-## 🎓 Education
+<img src="./assets/h-education.svg" width="100%" alt="Education" />
 
 | | |
 |---|---|
 | 🏛️ **B.S. Abdur Rahman Crescent Institute of Science and Technology** | B.Tech, Artificial Intelligence & Data Science · 2025 – 2029 · Sem 1 GPA **9.86**, Class Topper |
 | 🏫 **VELS** | Class XII **93%** · Class X **96%** · Inter-School Maths First Prize |
 
----
-
-## 📊 GitHub analytics
+<!-- ============ STATS ============ -->
+<img src="./assets/h-stats.svg" width="100%" alt="GitHub analytics" />
 
 <div align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=Assrar2007&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
@@ -321,28 +261,26 @@ Local research workspace that writes evidence-led, cited reports.
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Assrar2007&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
 </div>
 
----
-
-## 🐍 Contribution snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Assrar2007/Assrar2007/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Assrar2007/Assrar2007/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Assrar2007/Assrar2007/output/github-snake-dark.svg" width="100%" />
-  </picture>
-</div>
-
----
-
-## 🌐 Connect with me
+<!-- ============ SKYLINE + SNAKE ============ -->
+<img src="./assets/h-skyline.svg" width="100%" alt="Contribution universe" />
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/mohammed-assrar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:epicassrar0311@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Assrar2007"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://raw.githubusercontent.com/Assrar2007/Assrar2007/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution skyline" />
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/Assrar2007/Assrar2007/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 </div>
 
-<p align="center"><i>Open to collaborating on AI, data and tech-for-impact projects, internships and initiatives.</i></p>
+<!-- ============ CONNECT ============ -->
+<img src="./assets/h-connect.svg" width="100%" alt="Connect" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c4dff,50:00b4d8,100:00e5a8&height=120&section=footer" width="100%" alt="footer" />
+<div align="center">
+  <img src="./assets/connect.svg" width="100%" alt="Let's build something that matters" />
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/mohammed-assrar"><img src="./assets/btn-linkedin.svg" width="32%" alt="LinkedIn" /></a>
+  <a href="mailto:epicassrar0311@gmail.com"><img src="./assets/btn-email.svg" width="32%" alt="Email" /></a>
+  <a href="https://github.com/Assrar2007?tab=repositories"><img src="./assets/btn-github.svg" width="32%" alt="GitHub repositories" /></a>
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c4dff,50:00b4d8,100:00e5a8&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontColor=ffffff&fontAlignY=72" width="100%" alt="footer" />

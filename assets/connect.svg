@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#0b1020"/><stop offset="60%" stop-color="#121a3a"/><stop offset="100%" stop-color="#1b1036"/>
+</linearGradient>
+  <linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#4fc3f7"/><stop offset=".5" stop-color="#7c4dff"/><stop offset="1" stop-color="#00e5a8"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <filter id="b" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="35"/></filter>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+</defs>
+<style>
+  .h{font:800 46px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:url(#tx)}
+  .s{font:500 19px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:#c9d4ff}
+  .dot{animation:orbit 10s linear infinite;transform-origin:600px 115px}
+  @keyframes orbit{to{transform:rotate(360deg)}}
+  .o1{animation:float 9s ease-in-out infinite} .o2{animation:float 11s ease-in-out infinite reverse}
+  @keyframes float{50%{transform:translate(40px,-20px)}}
+</style>
+<rect width="1200" height="230" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="230" rx="20" fill="url(#grid)"/>
+<circle class="o1" cx="180" cy="60" r="110" fill="#00b4d8" opacity=".3" filter="url(#b)"/>
+<circle class="o2" cx="1030" cy="180" r="120" fill="#7c4dff" opacity=".35" filter="url(#b)"/>
+<g class="dot"><circle cx="600" cy="10" r="4" fill="#00e5a8"/><circle cx="600" cy="220" r="3" fill="#7c4dff"/></g>
+<text x="600" y="108" text-anchor="middle" class="h">Let's build something that matters</text>
+<text x="600" y="150" text-anchor="middle" class="s">Open to internships, collaborations, hackathons and tech-for-impact projects</text>
+<text x="600" y="182" text-anchor="middle" class="s" style="fill:#8f9bc8;font-size:16px">Chennai, India · B.Tech AI &amp; Data Science 2025–2029</text>
+</svg>

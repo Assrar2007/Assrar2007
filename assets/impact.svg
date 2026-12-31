@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+<style>
+  .n{font:800 44px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;opacity:0;animation:pop .7s cubic-bezier(.2,1.4,.4,1) forwards}
+  @keyframes pop{from{opacity:0;transform:scale(.6);transform-origin:center}to{opacity:1}}
+  .l{font:600 15px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:#b8c2e8;letter-spacing:.5px}
+  .bar{animation:glow 2.4s ease-in-out infinite}
+  @keyframes glow{50%{opacity:.25}}
+</style>
+
+<g transform="translate(5,10)">
+  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#4FC3F7" stroke-opacity="0.45"/>
+  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#4FC3F7" class="bar" style="animation-delay:0.0s"/>
+  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#4FC3F7" style="animation-delay:0.0s">7K+</text>
+  <text x="95.0" y="116" text-anchor="middle" class="l">LinkedIn followers</text>
+</g>
+<g transform="translate(205,10)">
+  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#7C4DFF" stroke-opacity="0.45"/>
+  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#7C4DFF" class="bar" style="animation-delay:0.3s"/>
+  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#7C4DFF" style="animation-delay:0.12s">2.8L+</text>
+  <text x="95.0" y="116" text-anchor="middle" class="l">post impressions</text>
+</g>
+<g transform="translate(405,10)">
+  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#00E5A8" stroke-opacity="0.45"/>
+  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#00E5A8" class="bar" style="animation-delay:0.6s"/>
+  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#00E5A8" style="animation-delay:0.24s">800+</text>
+  <text x="95.0" y="116" text-anchor="middle" class="l">students mentored</text>
+</g>
+<g transform="translate(605,10)">
+  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#FF9900" stroke-opacity="0.45"/>
+  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#FF9900" class="bar" style="animation-delay:0.8999999999999999s"/>
+  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#FF9900" style="animation-delay:0.36s">300+</text>
+  <text x="95.0" y="116" text-anchor="middle" class="l">AWS sign-ups driven</text>
+</g>
+<g transform="translate(805,10)">
+  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#E040FB" stroke-opacity="0.45"/>
+  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#E040FB" class="bar" style="animation-delay:1.2s"/>
+  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#E040FB" style="animation-delay:0.48s">50+</text>
+  <text x="95.0" y="116" text-anchor="middle" class="l">internships &amp; roles</text>
+</g>
+<g transform="translate(1005,10)">
+  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#FFB300" stroke-opacity="0.45"/>
+  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#FFB300" class="bar" style="animation-delay:1.5s"/>
+  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#FFB300" style="animation-delay:0.6s">10+</text>
+  <text x="95.0" y="116" text-anchor="middle" class="l">SIH prototypes</text>
+</g>
+</svg>
