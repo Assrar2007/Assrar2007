@@ -65,7 +65,7 @@ def achievements():
   <text x="24" y="164" class="s2">{l2}</text>
   <rect class="shine" x="-120" y="0" width="80" height="{ch}" fill="url(#shine)" style="animation-delay:{1.5 + i*0.4}s"/>
 </g>""")
-    write("achievements.svg", f"""
+    write("honours-cards.svg", f"""
 <svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
 <defs>
   <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
