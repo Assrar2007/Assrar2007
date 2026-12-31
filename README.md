@@ -116,13 +116,13 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 | Problem | Project | What it does | Demo |
 |---|---|---|---|
 | 26223 | [AapdaSetu](https://github.com/Assrar2007/aapdasetu-sih-26223) | Community flood preparedness and response | [Live](https://aapdasetu-sih-26223.vercel.app) |
-| 26225 | [26225-sih](https://github.com/Assrar2007/26225-sih) | SIH 26225 prototype | |
+| 26225 | [26225-sih](https://github.com/Assrar2007/26225-sih) | SIH 26225 prototype | [Live](https://assrar2007.github.io/26225-sih/) |
 | 26226 | [AstraLab](https://github.com/Assrar2007/astralab-sih-26226) | Space-rover demonstrator and mission control | [Live](https://astralab-sih-26226.vercel.app) |
 | 26231 | [26231-sih](https://github.com/Assrar2007/26231-sih) | Digital companion for field drug testing | |
-| 26236 | [Shelfwise](https://github.com/Assrar2007/shelfwise-packaging-advisor) | Evidence-aware packaging decision support | |
+| 26236 | [Shelfwise](https://github.com/Assrar2007/shelfwise-packaging-advisor) | Evidence-aware packaging decision support | [Live](https://assrar2007.github.io/shelfwise-packaging-advisor/) |
 | 26237 | [Provenance demo](https://github.com/Assrar2007/sih-26237-provenance-demo) | Provenance tracking prototype | |
-| 26240 | [26240-sih](https://github.com/Assrar2007/26240-sih) | SIH 26240 prototype | |
-| 26242 | [26242-sih](https://github.com/Assrar2007/26242-sih) | SIH 26242 prototype | |
+| 26240 | [26240-sih](https://github.com/Assrar2007/26240-sih) | SIH 26240 prototype | [Live](https://assrar2007.github.io/26240-sih/) |
+| 26242 | [26242-sih](https://github.com/Assrar2007/26242-sih) | SIH 26242 prototype | [Live](https://assrar2007.github.io/26242-sih/) |
 | 26261 | [AI Assurance Workbench](https://github.com/Assrar2007/sih-26261-ai-assurance-workbench) | AI assurance and evaluation workbench | |
 | — | [ReliefAir Planner](https://github.com/Assrar2007/reliefair-planner) | Relief logistics planning | [Live](https://reliefair-planner.vercel.app) |
 
