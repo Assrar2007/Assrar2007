@@ -58,7 +58,7 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 
 | 👥 **7K+** | 📣 **2.8L+** | 🎓 **800+** | ☁️ **300+** | 🏅 **Top 250** | 💼 **50+** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| LinkedIn followers | post impressions | students mentored across Tamil Nadu | AWS Builder Center sign-ups driven | of 900+ Google Student Ambassadors | internships, ambassador and leadership roles |
+| followers | impressions | mentored | AWS sign-ups | GSA of 900+ | roles |
 
 </div>
 
