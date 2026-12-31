@@ -341,7 +341,6 @@ Local research workspace that writes evidence-led, cited reports.
   <a href="https://www.linkedin.com/in/mohammed-assrar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:epicassrar0311@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/Assrar2007"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://assrarweb.vercel.app"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
 </div>
 
 <p align="center"><i>Open to collaborating on AI, data and tech-for-impact projects, internships and initiatives.</i></p>
