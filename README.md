@@ -67,27 +67,7 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 </details>
 
 <!-- ============ EXPERIENCE ============ -->
-<img src="./assets/h-experience.svg" width="100%" alt="Experience" />
-
-<details open>
-<summary><b>🧑‍💻 Tech internships</b></summary>
-<br/>
-
-| Role | Organisation | When |
-|---|---|---|
-| **Artificial Intelligence Intern**, Virtual Internship 7.0 | Infosys Springboard | Jun 2026 – now |
-| **ML, Data Science & AI Intern** | Coding Blocks School of Technology | Jun – Aug 2026 |
-| **AI Intern, UX/UI** | FlyRank AI | Jun – Sep 2026 |
-| **Artificial Intelligence Intern** (AICTE × IBM SkillsBuild) | Edunet Foundation | May – Aug 2026 |
-| **Web Developer Intern** | Oasis Infobyte | May – Jul 2026 |
-| **Artificial Intelligence Intern** | CodeAlpha | Jan – Feb 2026 |
-| **AI & ML / Cyber Security with GenAI / Employability with AI** (AICTE × IBM SkillsBuild, VOIS) | Edunet Foundation | Nov 2025 – Feb 2026 |
-| **Power BI · Microsoft Copilot · Microsoft Azure** (Microsoft Elevate × AICTE) | Microsoft | Dec 2025 – Jan 2026 |
-| **Frontend Developer** (HTML, CSS, JS, React) | Shamgar Software Solutions | Nov 2025 – Mar 2026 |
-| **Python Intern** (automation, APIs, backend) | Uptricks Services | Nov 2025 – Jan 2026 |
-| **Artificial Intelligence Intern** | Codec Technologies India | Sep – Oct 2025 |
-
-</details>
+<img src="./assets/h-experience-v2.svg" width="100%" alt="Experience" />
 
 <details>
 <summary><b>🌟 Leadership and community</b></summary>

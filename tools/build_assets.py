@@ -299,7 +299,7 @@ def connect():
 SECTIONS = [
     ("about", "About me", "who I am and what I build", "#4FC3F7"),
     ("honours", "Honours &amp; impact", "recognition along the way", "#FFB300"),
-    ("experience", "Experience", "internships · leadership · open source", "#7C4DFF"),
+    ("experience", "Experience", "leadership · open source · community", "#7C4DFF"),
     ("projects", "Featured projects", "click a card to open the repo", "#00E5A8"),
     ("stack", "Tech stack", "what I ship with", "#4FC3F7"),
     ("stats", "GitHub analytics", "updated live", "#E040FB"),
@@ -311,7 +311,7 @@ SECTIONS = [
 def headers():
     w, h = 1200, 92
     for slug, title, sub, col in SECTIONS:
-        write(f"h-{slug}.svg", f"""
+        write(f"h-{slug}{'-v2' if slug == 'experience' else ''}.svg", f"""
 <svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
 <defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="{col}"/><stop offset="1" stop-color="{col}" stop-opacity="0"/></linearGradient></defs>
 <style>

@@ -10,6 +10,6 @@
 </style>
 <rect class="sq" x="8" y="26" width="20" height="20" rx="5" fill="none" stroke="#7C4DFF" stroke-width="3"/>
 <text x="50" y="50" class="t">Experience</text>
-<text x="289" y="49" class="s">// internships · leadership · open source</text>
+<text x="289" y="49" class="s">// leadership · open source · community</text>
 <rect class="line" x="0" y="80" width="1200" height="3" rx="1.5" fill="url(#l)"/>
 </svg>
