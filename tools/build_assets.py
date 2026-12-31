@@ -29,7 +29,7 @@ ACHIEVEMENTS = [
     ("#FF9900", "#FFC46B", "cloud", "AWS Student Builder Campus Leader", "6-week campus outreach", "300+ AWS Builder Center sign-ups"),
     ("#00B4D8", "#7C4DFF", "bolt", "McKinsey Forward Alumni", "Problem solving, communication", "and leadership program"),
     ("#00E5A8", "#00B4D8", "rocket", "Top 1% Campus Ambassador", "EDC, IIT Delhi", "+ Top 1000 at Techfest IIT Bombay"),
-    ("#E040FB", "#7C4DFF", "cap", "9.86 / 10 GPA · Class Topper", "B.Tech AI &amp; Data Science", "BSA Crescent Institute · Sem 1"),
+    ("#E040FB", "#7C4DFF", "cap", "9.9 / 10 CGPA · Class Topper", "B.Tech AI &amp; Data Science", "BSA Crescent Institute · 1st year"),
 ]
 
 ICONS = {

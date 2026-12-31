@@ -46,7 +46,7 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 <img src="./assets/h-honours.svg" width="100%" alt="Honours and impact" />
 
 <div align="center">
-  <img src="./assets/achievements.svg" width="100%" alt="2026 Global Recognition Award · Top 250 Google Student Ambassador · AWS Student Builder Campus Leader · McKinsey Forward Alumni · Top 1% Campus Ambassador EDC IIT Delhi · 9.86 GPA Class Topper" />
+  <img src="./assets/achievements.svg" width="100%" alt="2026 Global Recognition Award · Top 250 Google Student Ambassador · AWS Student Builder Campus Leader · McKinsey Forward Alumni · Top 1% Campus Ambassador EDC IIT Delhi · 9.9 CGPA Class Topper (1st year)" />
   <br/>
   <img src="./assets/impact.svg" width="100%" alt="47 public repositories · 354 contributions this year · 15+ live deployments · 10+ SIH prototypes · 33 pull requests · 7K+ LinkedIn followers" />
 </div>
@@ -61,7 +61,7 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 - 🎪 **Top 1000 Campus Ambassadors**, Techfest '25, IIT Bombay
 - 📢 **Internshala Student Partner**, 4 consecutive terms, **Top 10** in term 1
 - ☁️ **Cloud Junction Campus Ambassador**, chosen from 10,000+ applicants
-- 🎓 **9.86 / 10 GPA**, **Class Topper**, Semester 1
+- 🎓 **9.9 / 10 CGPA**, **Class Topper**, 1st year
 - ➗ **First Prize**, Inter-School Mathematics Competition
 
 </details>
