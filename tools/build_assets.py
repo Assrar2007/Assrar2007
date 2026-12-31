@@ -89,12 +89,12 @@ def achievements():
 
 # ---------------------------------------------------------------- impact strip
 IMPACT = [
-    ("7K+", "LinkedIn followers", "#4FC3F7"),
-    ("2.8L+", "post impressions", "#7C4DFF"),
-    ("800+", "students mentored", "#00E5A8"),
-    ("300+", "AWS sign-ups driven", "#FF9900"),
-    ("50+", "internships &amp; roles", "#E040FB"),
+    ("47", "public repositories", "#4FC3F7"),
+    ("354", "contributions this year", "#00E5A8"),
+    ("15+", "live deployments", "#7C4DFF"),
     ("10+", "SIH prototypes", "#FFB300"),
+    ("33", "pull requests", "#E040FB"),
+    ("7K+", "LinkedIn followers", "#FF9900"),
 ]
 
 

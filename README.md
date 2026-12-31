@@ -48,7 +48,7 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 <div align="center">
   <img src="./assets/achievements.svg" width="100%" alt="2026 Global Recognition Award · Top 250 Google Student Ambassador · AWS Student Builder Campus Leader · McKinsey Forward Alumni · Top 1% Campus Ambassador EDC IIT Delhi · 9.86 GPA Class Topper" />
   <br/>
-  <img src="./assets/impact.svg" width="100%" alt="7K+ LinkedIn followers · 2.8L+ impressions · 800+ students mentored · 300+ AWS sign-ups · 50+ roles · 10+ SIH prototypes" />
+  <img src="./assets/impact.svg" width="100%" alt="47 public repositories · 354 contributions this year · 15+ live deployments · 10+ SIH prototypes · 33 pull requests · 7K+ LinkedIn followers" />
 </div>
 
 <details>

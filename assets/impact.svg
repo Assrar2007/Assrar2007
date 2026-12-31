@@ -10,37 +10,37 @@
 <g transform="translate(5,10)">
   <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#4FC3F7" stroke-opacity="0.45"/>
   <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#4FC3F7" class="bar" style="animation-delay:0.0s"/>
-  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#4FC3F7" style="animation-delay:0.0s">7K+</text>
-  <text x="95.0" y="116" text-anchor="middle" class="l">LinkedIn followers</text>
+  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#4FC3F7" style="animation-delay:0.0s">47</text>
+  <text x="95.0" y="116" text-anchor="middle" class="l">public repositories</text>
 </g>
 <g transform="translate(205,10)">
-  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#7C4DFF" stroke-opacity="0.45"/>
-  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#7C4DFF" class="bar" style="animation-delay:0.3s"/>
-  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#7C4DFF" style="animation-delay:0.12s">2.8L+</text>
-  <text x="95.0" y="116" text-anchor="middle" class="l">post impressions</text>
+  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#00E5A8" stroke-opacity="0.45"/>
+  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#00E5A8" class="bar" style="animation-delay:0.3s"/>
+  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#00E5A8" style="animation-delay:0.12s">354</text>
+  <text x="95.0" y="116" text-anchor="middle" class="l">contributions this year</text>
 </g>
 <g transform="translate(405,10)">
-  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#00E5A8" stroke-opacity="0.45"/>
-  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#00E5A8" class="bar" style="animation-delay:0.6s"/>
-  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#00E5A8" style="animation-delay:0.24s">800+</text>
-  <text x="95.0" y="116" text-anchor="middle" class="l">students mentored</text>
+  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#7C4DFF" stroke-opacity="0.45"/>
+  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#7C4DFF" class="bar" style="animation-delay:0.6s"/>
+  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#7C4DFF" style="animation-delay:0.24s">15+</text>
+  <text x="95.0" y="116" text-anchor="middle" class="l">live deployments</text>
 </g>
 <g transform="translate(605,10)">
-  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#FF9900" stroke-opacity="0.45"/>
-  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#FF9900" class="bar" style="animation-delay:0.8999999999999999s"/>
-  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#FF9900" style="animation-delay:0.36s">300+</text>
-  <text x="95.0" y="116" text-anchor="middle" class="l">AWS sign-ups driven</text>
+  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#FFB300" stroke-opacity="0.45"/>
+  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#FFB300" class="bar" style="animation-delay:0.8999999999999999s"/>
+  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#FFB300" style="animation-delay:0.36s">10+</text>
+  <text x="95.0" y="116" text-anchor="middle" class="l">SIH prototypes</text>
 </g>
 <g transform="translate(805,10)">
   <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#E040FB" stroke-opacity="0.45"/>
   <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#E040FB" class="bar" style="animation-delay:1.2s"/>
-  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#E040FB" style="animation-delay:0.48s">50+</text>
-  <text x="95.0" y="116" text-anchor="middle" class="l">internships &amp; roles</text>
+  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#E040FB" style="animation-delay:0.48s">33</text>
+  <text x="95.0" y="116" text-anchor="middle" class="l">pull requests</text>
 </g>
 <g transform="translate(1005,10)">
-  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#FFB300" stroke-opacity="0.45"/>
-  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#FFB300" class="bar" style="animation-delay:1.5s"/>
-  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#FFB300" style="animation-delay:0.6s">10+</text>
-  <text x="95.0" y="116" text-anchor="middle" class="l">SIH prototypes</text>
+  <rect width="190" height="150" rx="16" fill="#0f1630" stroke="#FF9900" stroke-opacity="0.45"/>
+  <rect x="20" y="0" width="150" height="3" rx="1.5" fill="#FF9900" class="bar" style="animation-delay:1.5s"/>
+  <text x="95.0" y="78" text-anchor="middle" class="n" fill="#FF9900" style="animation-delay:0.6s">7K+</text>
+  <text x="95.0" y="116" text-anchor="middle" class="l">LinkedIn followers</text>
 </g>
 </svg>
