@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#111a3a"/>
+      <stop offset="100%" stop-color="#1a0f33"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="50%" stop-color="#7c4dff"/>
+      <stop offset="100%" stop-color="#00e5a8"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="40"/></filter>
+  </defs>
+  <style>
+    .name{font:800 58px 'Segoe UI',Inter,Arial,sans-serif;fill:url(#txt)}
+    .tag{font:500 22px 'Segoe UI',Inter,Arial,sans-serif;fill:#c9d4ff}
+    .role{font:600 24px Consolas,'Courier New',monospace;fill:#00e5a8;opacity:0}
+    .r1{animation:cycle 12s infinite 0s}
+    .r2{animation:cycle 12s infinite 3s}
+    .r3{animation:cycle 12s infinite 6s}
+    .r4{animation:cycle 12s infinite 9s}
+    @keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%,21%{opacity:1;transform:translateY(0)}25%,100%{opacity:0}}
+    .cursor{fill:#00e5a8;animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .orb{animation:float 9s ease-in-out infinite}
+    .orb2{animation:float 11s ease-in-out infinite reverse}
+    @keyframes float{50%{transform:translate(30px,-20px)}}
+  </style>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <circle class="orb" cx="1020" cy="70" r="110" fill="#7c4dff" opacity="0.35" filter="url(#glow)"/>
+  <circle class="orb2" cx="160" cy="250" r="120" fill="#00b4d8" opacity="0.3" filter="url(#glow)"/>
+  <text x="600" y="120" text-anchor="middle" class="name">Mohammed Assrarullah</text>
+  <text x="600" y="165" text-anchor="middle" class="tag">B.Tech AI &amp; Data Science · BSA Crescent Institute · Chennai</text>
+  <g transform="translate(0,0)">
+    <text x="600" y="225" text-anchor="middle" class="role r1">&gt; 2026 Global Recognition Award winner</text>
+    <text x="600" y="225" text-anchor="middle" class="role r2">&gt; Top 250 Google Student Ambassador · AWS SBCL</text>
+    <text x="600" y="225" text-anchor="middle" class="role r3">&gt; shipping AI products on Azure, Docker &amp; Vercel</text>
+    <text x="600" y="225" text-anchor="middle" class="role r4">&gt; 10+ Smart India Hackathon builds · open source</text>
+  </g>
+  <rect x="300" y="258" width="600" height="2" fill="#ffffff" opacity="0.08"/>
+</svg>
