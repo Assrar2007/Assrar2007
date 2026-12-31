@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#7C4DFF"/><stop offset="1" stop-color="#7C4DFF" stop-opacity="0"/></linearGradient></defs>
+<style>
+  .t{font:800 40px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:#7C4DFF}
+  .s{font:500 21px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:#8f9bc8}
+  .line{animation:grow 1.2s ease-out forwards;transform-origin:0 0;transform:scaleX(0)}
+  @keyframes grow{to{transform:scaleX(1)}}
+  .sq{animation:spin 6s linear infinite;transform-origin:18px 36px}
+  @keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<rect class="sq" x="8" y="26" width="20" height="20" rx="5" fill="none" stroke="#7C4DFF" stroke-width="3"/>
+<text x="50" y="50" class="t">Open source</text>
+<text x="310" y="49" class="s">// programs I contribute to</text>
+<rect class="line" x="0" y="80" width="1200" height="3" rx="1.5" fill="url(#l)"/>
+</svg>

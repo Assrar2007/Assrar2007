@@ -67,50 +67,21 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 </details>
 
 <!-- ============ EXPERIENCE ============ -->
-<img src="./assets/h-experience-v2.svg" width="100%" alt="Experience" />
+<img src="./assets/h-opensource.svg" width="100%" alt="Open source" />
 
-<details>
-<summary><b>🌟 Leadership and community</b></summary>
-<br/>
+| Program | Role |
+|---|---|
+| 🌸 **GirlScript Summer of Code 2026** | Contributor · Campus Ambassador |
+| 🌞 **Social Summer of Code**, Season 5 | Contributor |
+| ❄️ **Social Winter of Code** | Contributor |
+| 🌱 **Nexus Spring of Code 2026** | Contributor |
+| 🌍 **Open Source Connect Global 2026** | Contributor · Campus Lead |
 
-| Role | Organisation | Highlight |
-|---|---|---|
-| **Google Student Ambassador** 1.0 → 2.0 → 3.0 | Google Student Ambassadors (India) | Ranger Tier, then Top 250, then Mentor to 680+ ambassadors |
-| **Student Builder Campus Leader** | Amazon Web Services | 8 class talks, 2 pitches, 2 tabling events, **300+ sign-ups** |
-| **McKinsey Forward Program**, Alumni | McKinsey & Company | Structured problem-solving, communication, leadership |
-| **Community Manager** | HYPEDIN | Co-mentored **800+ students** across Tamil Nadu |
-| **AI Campus Leader** | Masters' Union | AI campus event with **200+ registrations** |
-| **Campus Crew Member** | HackerRank | Chosen through a competitive interview |
-| **Campus Mantri** 1.0 and 2.0 | GeeksforGeeks | 6-month tenure completed with a certificate |
-| **External Outreach** | Crescent Innovation & Startup Club | College-wide startup and innovation outreach |
-| **Student Council Associate** | BSA Crescent Institute | TEDx operations, admissions campaign |
-| **Green Rotaractor** | BSA Crescent Institute | Sustainability drives |
-| **Youth Ambassador** | HundrED × International Baccalaureate | Global education-innovation network |
-| **Ambassador**, UEF Summit 2025 | United Economic Forum | Event coordination and outreach |
+<!-- ============ ACTIVITY ============ -->
+<img src="./assets/h-activity.svg" width="100%" alt="Shipping log" />
 
-</details>
-
-<details>
-<summary><b>🧩 Open source</b></summary>
-<br/>
-
-- **GirlScript Summer of Code 2026**: Contributor and Campus Ambassador
-- **Social Summer of Code**, Season 5: Contributor
-- **Social Winter of Code (SWOC)**: Open Source Contributor
-- **Nexus Spring of Code 2026**: Contributor
-- **Open Source Connect Global 2026**: Contributor and **Campus Lead**
-
-</details>
-
-<details>
-<summary><b>🎤 Campus ambassador programs</b> (20+)</summary>
-<br/>
-
-**IIT ecosystems:** Techfest IIT Bombay ('25 and '26) · E-Cell IIT Bombay · EDC IIT Delhi (Top 1%) · TRYST IIT Delhi · AuroFx (IIT Delhi startup) · Udgam IIT Guwahati · Blithchron IIT Gandhinagar
-
-**Tech and brands:** Cloud Junction · GrowQR AI (Global) · Paytm · Air India · Internshala (4 terms) · Edu-versity · Nerds Room (AI Clash) · SkillCup · ZyoraByte · Viral Wave · DoraDAO (GWY Conf '26)
-
-</details>
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
 
 <!-- ============ PROJECTS ============ -->
 <img src="./assets/h-projects.svg" width="100%" alt="Featured projects" />
