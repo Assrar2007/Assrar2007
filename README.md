@@ -124,7 +124,7 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 | 26240 | [26240-sih](https://github.com/Assrar2007/26240-sih) | SIH 26240 prototype | [Live](https://assrar2007.github.io/26240-sih/) |
 | 26242 | [26242-sih](https://github.com/Assrar2007/26242-sih) | SIH 26242 prototype | [Live](https://assrar2007.github.io/26242-sih/) |
 | 26261 | [AI Assurance Workbench](https://github.com/Assrar2007/sih-26261-ai-assurance-workbench) | AI assurance and evaluation workbench | [Live](https://sih-26261-ai-assurance-workbench.onrender.com) |
-| — | [ReliefAir Planner](https://github.com/Assrar2007/reliefair-planner) | Relief logistics planning | [Live](https://reliefair-planner.vercel.app) |
+| 26206 | [ReliefAir Planner](https://github.com/Assrar2007/reliefair-planner) | Relief logistics planning | [Live](https://reliefair-planner.vercel.app) |
 
 </details>
 
