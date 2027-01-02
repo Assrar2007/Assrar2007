@@ -118,12 +118,12 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 | 26223 | [AapdaSetu](https://github.com/Assrar2007/aapdasetu-sih-26223) | Community flood preparedness and response | [Live](https://aapdasetu-sih-26223.vercel.app) |
 | 26225 | [26225-sih](https://github.com/Assrar2007/26225-sih) | SIH 26225 prototype | [Live](https://assrar2007.github.io/26225-sih/) |
 | 26226 | [AstraLab](https://github.com/Assrar2007/astralab-sih-26226) | Space-rover demonstrator and mission control | [Live](https://astralab-sih-26226.vercel.app) |
-| 26231 | [26231-sih](https://github.com/Assrar2007/26231-sih) | Digital companion for field drug testing | |
+| 26231 | [26231-sih](https://github.com/Assrar2007/26231-sih) | Digital companion for field drug testing | [Live](https://26231-sih.netlify.app) |
 | 26236 | [Shelfwise](https://github.com/Assrar2007/shelfwise-packaging-advisor) | Evidence-aware packaging decision support | [Live](https://assrar2007.github.io/shelfwise-packaging-advisor/) |
-| 26237 | [Provenance demo](https://github.com/Assrar2007/sih-26237-provenance-demo) | Provenance tracking prototype | |
+| 26237 | [Provenance demo](https://github.com/Assrar2007/sih-26237-provenance-demo) | Provenance tracking prototype | [Live](https://sih-26237-provenance-demo.netlify.app) |
 | 26240 | [26240-sih](https://github.com/Assrar2007/26240-sih) | SIH 26240 prototype | [Live](https://assrar2007.github.io/26240-sih/) |
 | 26242 | [26242-sih](https://github.com/Assrar2007/26242-sih) | SIH 26242 prototype | [Live](https://assrar2007.github.io/26242-sih/) |
-| 26261 | [AI Assurance Workbench](https://github.com/Assrar2007/sih-26261-ai-assurance-workbench) | AI assurance and evaluation workbench | |
+| 26261 | [AI Assurance Workbench](https://github.com/Assrar2007/sih-26261-ai-assurance-workbench) | AI assurance and evaluation workbench | [Live](https://sih-26261-ai-assurance-workbench.onrender.com) |
 | — | [ReliefAir Planner](https://github.com/Assrar2007/reliefair-planner) | Relief logistics planning | [Live](https://reliefair-planner.vercel.app) |
 
 </details>
@@ -133,7 +133,7 @@ I sit where **building** meets **community**. I ship full-stack AI products, fro
 <br/>
 
 - 🛡️ [AI Network Intrusion Detection System](https://github.com/Assrar2007/AI-Network-Intrusion-Detection-System): Random Forest traffic classifier with a Streamlit dashboard
-- 🗣️ [Multilingual Voice Mental-Health Screening](https://github.com/Assrar2007/Multilingual-Voice-Based-Mental-Health-Screening-Assistant-for-Students): English, Hinglish and Tamil voice stress screening with helpline escalation
+- 🗣️ [Multilingual Voice Mental-Health Screening](https://github.com/Assrar2007/Multilingual-Voice-Based-Mental-Health-Screening-Assistant-for-Students): English, Hinglish and Tamil voice stress screening with helpline escalation · [Live](https://assrar2007-multilingual-voice-based-mental-health-sc-app-7quqcr.streamlit.app/)
 - 🎭 [Emotion Detector](https://github.com/Assrar2007/Face-Recognition---App): real-time 7-class facial emotion recognition (TensorFlow, OpenCV)
 - 🧪 [ODVPA Phase 0](https://github.com/Assrar2007/odvpa-phase0): Florence-2 running in the browser on WebGPU
 - 💬 [CodeAlpha FAQ Chatbot](https://github.com/Assrar2007/CodeAlpha-Internship-FAQ-Chatbot): answers only from a reviewed knowledge base · [Live](https://codealpha-internship-faq-chatbot-wzmynxl5fpnx6dkxnpmk7t.streamlit.app)
